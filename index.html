@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlessedOps | Security Portfolio</title>
+    <meta name="description" content="Security research portfolio — offensive tools, bug bounty methodology, and Web3 security research by BlessedOps.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@400;500;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg: #0a0a0f; --surface: #12121a; --card: #1a1a25; --border: rgba(255,255,255,0.06); --text: #e4e0d8; --muted: #6a6670; --green: #4ade80; --red: #f87171; --blue: #60a5fa; --amber: #fbbf24; --font: 'Cabinet Grotesk', system-ui, sans-serif; }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family: var(--font); background: var(--bg); color: var(--text); min-height: 100vh; }
+        .container { max-width: 900px; margin: 0 auto; padding: 80px 24px; }
+        h1 { font-size: 3rem; font-weight: 900; letter-spacing: -0.03em; margin-bottom: 8px; }
+        h1 span { color: var(--green); }
+        .subtitle { color: var(--muted); font-size: 1.1rem; margin-bottom: 60px; }
+        h2 { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; color: var(--muted); margin-bottom: 24px; }
+        .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 64px; }
+        .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; text-align: center; }
+        .stat-num { font-size: 2.5rem; font-weight: 900; line-height: 1; }
+        .stat-num.green { color: var(--green); }
+        .stat-num.blue { color: var(--blue); }
+        .stat-num.amber { color: var(--amber); }
+        .stat-num.red { color: var(--red); }
+        .stat-label { font-size: 0.75rem; color: var(--muted); margin-top: 8px; text-transform: uppercase; letter-spacing: 1px; }
+        .tools { display: flex; flex-direction: column; gap: 12px; margin-bottom: 64px; }
+        .tool { display: flex; align-items: center; justify-content: space-between; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; transition: border-color 0.3s; text-decoration: none; color: var(--text); }
+        .tool:hover { border-color: var(--green); }
+        .tool-left { display: flex; flex-direction: column; gap: 4px; }
+        .tool-name { font-weight: 700; font-size: 1rem; }
+        .tool-desc { font-size: 0.85rem; color: var(--muted); }
+        .tool-tag { font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; padding: 4px 10px; border-radius: 6px; background: rgba(74,222,128,0.1); color: var(--green); }
+        .areas { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 64px; }
+        .area { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+        .area h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 8px; }
+        .area p { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
+        .stack { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 64px; }
+        .stack span { font-size: 0.8rem; padding: 6px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; color: var(--muted); font-weight: 500; }
+        .footer { text-align: center; padding: 40px 0; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--muted); }
+        .footer a { color: var(--green); text-decoration: none; }
+        @media (max-width: 600px) {
+            .stats { grid-template-columns: repeat(2, 1fr); }
+            .areas { grid-template-columns: 1fr; }
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Blessed<span>Ops</span></h1>
+        <p class="subtitle">Security Researcher &mdash; Red Team &mdash; Bug Bounty Hunter</p>
+
+        <h2>At a Glance</h2>
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-num green">5</div>
+                <div class="stat-label">Tools Built</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num blue">3</div>
+                <div class="stat-label">Research Areas</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num amber">2</div>
+                <div class="stat-label">Languages</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num red">15+</div>
+                <div class="stat-label">Programs Tested</div>
+            </div>
+        </div>
+
+        <h2>Tools</h2>
+        <div class="tools">
+            <a href="https://github.com/babakizo420/CyberArmor-Red-Team-Kit" class="tool" target="_blank" rel="noopener">
+                <div class="tool-left">
+                    <span class="tool-name">CyberArmor Red Team Kit</span>
+                    <span class="tool-desc">EIP-2612 permit phishing simulation &mdash; full attack chain with Telegram C2</span>
+                </div>
+                <span class="tool-tag">Web3</span>
+            </a>
+            <a href="https://github.com/babakizo420/burp-auth-tagger" class="tool" target="_blank" rel="noopener">
+                <div class="tool-left">
+                    <span class="tool-name">Burp Auth Tagger</span>
+                    <span class="tool-desc">Burp Suite extension &mdash; auto-tag auth endpoints + flag missing CSRF</span>
+                </div>
+                <span class="tool-tag">Burp</span>
+            </a>
+            <a href="https://github.com/babakizo420/blessedops-auth-recon" class="tool" target="_blank" rel="noopener">
+                <div class="tool-left">
+                    <span class="tool-name">Auth Recon Tagger</span>
+                    <span class="tool-desc">Classify auth endpoints from URL lists &mdash; JSON output, scope filtering</span>
+                </div>
+                <span class="tool-tag">Recon</span>
+            </a>
+            <a href="https://github.com/babakizo420/ecom-recon-shopify-template" class="tool" target="_blank" rel="noopener">
+                <div class="tool-left">
+                    <span class="tool-name">E-commerce Recon Template</span>
+                    <span class="tool-desc">Passive OSINT methodology for e-commerce attack surface mapping</span>
+                </div>
+                <span class="tool-tag">OSINT</span>
+            </a>
+            <a href="https://github.com/babakizo420/vulnerability-disclosure-template" class="tool" target="_blank" rel="noopener">
+                <div class="tool-left">
+                    <span class="tool-name">Vulnerability Disclosure Template</span>
+                    <span class="tool-desc">Structured report template with CVSS scoring guide</span>
+                </div>
+                <span class="tool-tag">Process</span>
+            </a>
+        </div>
+
+        <h2>Research Areas</h2>
+        <div class="areas">
+            <div class="area">
+                <h3>Web Application Security</h3>
+                <p>OWASP Top 10, authentication bypass, CSRF, IDOR, session management. Focus on auth flows and password reset mechanisms.</p>
+            </div>
+            <div class="area">
+                <h3>Web3 / Smart Contract Security</h3>
+                <p>EIP-2612 permit phishing, ERC20 approval exploits, gasless signature attacks. Built full simulation framework.</p>
+            </div>
+            <div class="area">
+                <h3>Reconnaissance Automation</h3>
+                <p>Custom tooling for auth endpoint classification, subdomain enumeration, and e-commerce fingerprinting. Multilingual (EN/FR).</p>
+            </div>
+            <div class="area">
+                <h3>Compliance &amp; Hardening</h3>
+                <p>NDPA 2023 (Nigerian data protection), security header auditing, CI/CD security gates. Built automated compliance checks.</p>
+            </div>
+        </div>
+
+        <h2>Stack</h2>
+        <div class="stack">
+            <span>Python</span>
+            <span>Bash</span>
+            <span>JavaScript</span>
+            <span>Solidity</span>
+            <span>Burp Suite</span>
+            <span>Caido</span>
+            <span>Nuclei</span>
+            <span>FFUF</span>
+            <span>Nmap</span>
+            <span>Nikto</span>
+            <span>SQLMap</span>
+            <span>Docker</span>
+        </div>
+
+        <div class="footer">
+            <a href="https://github.com/babakizo420">github.com/babakizo420</a>
+        </div>
+    </div>
+</body>
+</html>
